@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A Behrend-type lower bound for r₃(N): the constant 2√(2 ln(2000/1119)) = 2.1553872…"
+authors:
+  - name: "Vynet"
+    website: "https://vynet.ai"
+    email: "info@vynet.ai"
+version: "2.3"
+date-released: "2026-11-29"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/vynet-ai/erdos-142-lower-bound"
+url: "https://github.com/vynet-ai/erdos-142-lower-bound"
+abstract: >-
+  A one-sided lower bound of Behrend shape for r₃(N), the largest size of a subset of {1, …, N}
+  with no three-term arithmetic progression: for every C > 2√(2 ln(2000/1119)) = 2.1553872… (Theorem 1),
+  and with a second block family for every C > 2√(2 ln(10⁹/559610553)) = 2.1550205… (Theorem 10.1),
+  r₃(N) ≥ N·exp(−C√(ln N)) for all sufficiently large N. Full proof, certificates and exact
+  verification programs. Erdős Problem 142.
+keywords:
+  - additive combinatorics
+  - arithmetic progressions
+  - Behrend construction
+  - Erdős Problem 142
+  - computer-assisted proof
+preferred-citation:
+  type: unpublished
+  title: "A Behrend-type lower bound for r₃(N): the constant 2√(2 ln(2000/1119)) = 2.1553872…"
+  authors:
+    - name: "Vynet"
+  year: 2026
+  month: 11
+  url: "https://github.com/vynet-ai/erdos-142-lower-bound"
+  notes: "Manuscript version 2.3, with certificates and verification programs."
