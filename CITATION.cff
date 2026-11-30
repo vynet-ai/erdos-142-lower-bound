@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "A Behrend-type lower bound for r₃(N): the constant 2√(2 ln(2000/1119)) = 2.1553872…"
+title: "A Behrend-type lower bound for r₃(N): the constant 2√(2 ln(10⁹/559610553)) = 2.1550205…"
 authors:
   - name: "Vynet"
     website: "https://vynet.ai"
@@ -26,7 +26,7 @@ keywords:
   - computer-assisted proof
 preferred-citation:
   type: unpublished
-  title: "A Behrend-type lower bound for r₃(N): the constant 2√(2 ln(2000/1119)) = 2.1553872…"
+  title: "A Behrend-type lower bound for r₃(N): the constant 2√(2 ln(10⁹/559610553)) = 2.1550205…"
   authors:
     - name: "Vynet"
   year: 2026
